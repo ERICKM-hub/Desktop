@@ -1,0 +1,10 @@
+# for loop
+for i in [0,1,2,3,4,5,6,7,8,9]:
+    print(i)
+
+for i in range(100):
+    print(i)
+
+names=["peshie","clem","Aggie","Erick"]
+for name in names:
+    print(names)
